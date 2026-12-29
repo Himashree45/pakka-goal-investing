@@ -10,7 +10,7 @@ A goal-first investing concept for first-time earners
 
 Team Aivelle | PMx 2027, Round 1 | Groww problem statement
 
-**[Read the full case deck](docs/pakka-deck.pdf)**
+**[Read the full case deck](pakka-deck.pdf)**
 
 </div>
 
@@ -105,7 +105,7 @@ It includes a simulator (market fall, price rise, rate cut, job loss), approval 
 | [Allocation and AI](docs/03-allocation-and-ai.md) | How are decisions made? |
 | [Metrics and validation](docs/04-metrics-and-validation.md) | How will we know it works? |
 | [GTM and risks](docs/05-gtm-and-risks.md) | How does it grow, and what can go wrong? |
-| [Case deck](docs/pakka-deck.pdf) | The full submission |
+| [Case deck](pakka-deck.pdf) | The full submission |
 
 ## Team Aivelle
 
